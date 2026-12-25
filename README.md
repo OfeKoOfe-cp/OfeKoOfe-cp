@@ -2,7 +2,7 @@
 
 [![yuzzy.tech](https://img.shields.io/badge/yuzzy.tech-140B10?style=flat-square&labelColor=571C38)](https://yuzzy.tech)
 [![Discord](https://img.shields.io/badge/discord-ofekoofe-140B10?style=flat-square&logo=discord&logoColor=8E2A4F&labelColor=0D0A0C)](https://discord.com)
-[![Contact](https://img.shields.io/badge/contact-nohello.net-140B10?style=flat-square&labelColor=571C38)](https://nohello.net)
+[![nohello.net](https://img.shields.io/badge/nohello.net-140B10?style=flat-square&labelColor=571C38)](https://nohello.net)
 
 ---
 
