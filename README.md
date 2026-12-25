@@ -1,16 +1,21 @@
-https://dead.cx/ofekoofe
+# OfeKoOfe
 
-## Języczki
+[![yuzzy.tech](https://img.shields.io/badge/yuzzy.tech-140B10?style=flat-square&labelColor=571C38)](https://yuzzy.tech)
+[![Discord](https://img.shields.io/badge/discord-ofekoofe-140B10?style=flat-square&logo=discord&logoColor=8E2A4F&labelColor=0D0A0C)](https://discord.com)
+[![Contact](https://img.shields.io/badge/contact-nohello.net-140B10?style=flat-square&labelColor=571C38)](https://nohello.net)
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+---
 
-![Terminal](metrics.terminal.svg)
-![Steam](metrics.steam.svg)
+### Stack
 
-## Zanim zaczniesz pierdolic
+| | |
+| :--- | :--- |
+| **Languages** | ![C++](https://img.shields.io/badge/C++-140B10?style=flat-square&logo=cplusplus&logoColor=8E2A4F) ![C#](https://img.shields.io/badge/C%23-140B10?style=flat-square&logo=csharp&logoColor=8E2A4F) ![Python](https://img.shields.io/badge/Python-140B10?style=flat-square&logo=python&logoColor=8E2A4F) |
+| **Web / UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-140B10?style=flat-square&logo=typescript&logoColor=8E2A4F) ![CSS](https://img.shields.io/badge/CSS-140B10?style=flat-square&logo=css3&logoColor=8E2A4F) |
 
-- Wejdz na [nohello.net](https://nohello.net) i sie wczytaj
+---
+
+### Links
+
+- [yuzzy.tech](https://yuzzy.tech)
+- [nohello.net](https://nohello.net)
